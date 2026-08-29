@@ -1,0 +1,2 @@
+# git-g
+learning git
